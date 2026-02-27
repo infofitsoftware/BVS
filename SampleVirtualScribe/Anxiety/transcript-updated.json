@@ -1,0 +1,362 @@
+{
+  "Conversation": {
+    "ClinicalInsights": [],
+    "ConversationId": "GceV6dX2cnViKqXqogQrFN",
+    "LanguageCode": "en-US",
+    "SessionId": "22e5f329-8fef-43b7-995b-87346a44c580",
+    "TranscriptItems": [
+      {
+        "BeginAudioTime": 65.206,
+        "Confidence": 0.7741,
+        "Content": "Test",
+        "EndAudioTime": 65.326,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 65.326,
+        "Content": ",",
+        "EndAudioTime": 65.326,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 65.416,
+        "Confidence": 0.9864,
+        "Content": "test",
+        "EndAudioTime": 65.616,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 65.616,
+        "Content": ",",
+        "EndAudioTime": 65.616,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 65.676,
+        "Confidence": 0.997,
+        "Content": "test",
+        "EndAudioTime": 66.016,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 66.016,
+        "Content": ",",
+        "EndAudioTime": 66.016,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 66.246,
+        "Confidence": 0.9943,
+        "Content": "test",
+        "EndAudioTime": 67.046,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 67.046,
+        "Content": ",",
+        "EndAudioTime": 67.046,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 67.056,
+        "Confidence": 0.9976,
+        "Content": "test",
+        "EndAudioTime": 67.136,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 67.136,
+        "Content": ".",
+        "EndAudioTime": 67.136,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 68.246,
+        "Confidence": 0.9866,
+        "Content": "Testing",
+        "EndAudioTime": 68.606,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 68.606,
+        "Confidence": 0.5303,
+        "Content": "this",
+        "EndAudioTime": 68.806,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 68.806,
+        "Confidence": 0.9962,
+        "Content": "recording",
+        "EndAudioTime": 69.206,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 69.206,
+        "Confidence": 0.998,
+        "Content": "is",
+        "EndAudioTime": 69.366,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 69.366,
+        "Confidence": 0.9989,
+        "Content": "on",
+        "EndAudioTime": 69.966,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 69.966,
+        "Content": ",",
+        "EndAudioTime": 69.966,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 70.516,
+        "Confidence": 0.8317,
+        "Content": "it's",
+        "EndAudioTime": 70.686,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 70.686,
+        "Confidence": 0.9971,
+        "Content": "like",
+        "EndAudioTime": 71.046,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 71.046,
+        "Confidence": 0.9968,
+        "Content": "the",
+        "EndAudioTime": 71.686,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 72.136,
+        "Confidence": 0.6492,
+        "Content": "bot",
+        "EndAudioTime": 72.506,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 72.506,
+        "Confidence": 0.9968,
+        "Content": "cannot",
+        "EndAudioTime": 72.796,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 72.796,
+        "Confidence": 0.9962,
+        "Content": "chat",
+        "EndAudioTime": 73.636,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 73.636,
+        "Content": ".",
+        "EndAudioTime": 73.636,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 86.246,
+        "Confidence": 0.8342,
+        "Content": "To",
+        "EndAudioTime": 86.366,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 86.366,
+        "Confidence": 0.8244,
+        "Content": "be",
+        "EndAudioTime": 86.486,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 86.486,
+        "Confidence": 0.8892,
+        "Content": "a",
+        "EndAudioTime": 86.616,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 86.616,
+        "Confidence": 0.9968,
+        "Content": "host",
+        "EndAudioTime": 87.506,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 96.276,
+        "Confidence": 0.9689,
+        "Content": "All",
+        "EndAudioTime": 96.686,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 96.686,
+        "Confidence": 0.9957,
+        "Content": "participants",
+        "EndAudioTime": 97.476,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 97.476,
+        "Confidence": 0.9973,
+        "Content": "can",
+        "EndAudioTime": 97.646,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 97.646,
+        "Confidence": 0.9919,
+        "Content": "chat",
+        "EndAudioTime": 98.436,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 98.436,
+        "Content": ".",
+        "EndAudioTime": 98.436,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 146.646,
+        "Confidence": 0.9966,
+        "Content": "OK",
+        "EndAudioTime": 146.966,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 146.966,
+        "Content": ",",
+        "EndAudioTime": 146.966,
+        "Type": "punctuation"
+      },
+      {
+        "BeginAudioTime": 147.046,
+        "Confidence": 0.9964,
+        "Content": "and",
+        "EndAudioTime": 147.166,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 147.166,
+        "Confidence": 0.9968,
+        "Content": "then",
+        "EndAudioTime": 147.406,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 147.406,
+        "Confidence": 0.9966,
+        "Content": "call",
+        "EndAudioTime": 147.956,
+        "Type": "pronunciation"
+      },
+      {
+        "BeginAudioTime": 147.956,
+        "Content": ".",
+        "EndAudioTime": 147.956,
+        "Type": "punctuation"
+      }
+    ],
+    "TranscriptSegments": [
+      {
+        "BeginAudioTime": 65.206,
+        "Content": "Test, test, test,",
+        "EndAudioTime": 66.016,
+        "ParticipantDetails": {
+          "ParticipantRole": "CLINICIAN_0"
+        },
+        "SectionDetails": {
+          "SectionName": "SMALL_TALK"
+        },
+        "SegmentId": "dab99aea-192d-40f2-9790-eefcb2cf31dd"
+      },
+      {
+        "BeginAudioTime": 66.246,
+        "Content": "test, test.",
+        "EndAudioTime": 67.136,
+        "ParticipantDetails": {
+          "ParticipantRole": "PATIENT_0"
+        },
+        "SectionDetails": {
+          "SectionName": "SMALL_TALK"
+        },
+        "SegmentId": "24368102-f530-425c-9336-c3e125515960"
+      },
+      {
+        "BeginAudioTime": 68.246,
+        "Content": "Testing this recording is on, it's like the bot cannot chat.",
+        "EndAudioTime": 73.636,
+        "ParticipantDetails": {
+          "ParticipantRole": "CLINICIAN_0"
+        },
+        "SectionDetails": {
+          "SectionName": "SMALL_TALK"
+        },
+        "SegmentId": "4c6951d8-7e92-47ef-81ba-6722e332084c"
+      },
+      {
+        "BeginAudioTime": 86.246,
+        "Content": "To be a host",
+        "EndAudioTime": 87.506,
+        "ParticipantDetails": {
+          "ParticipantRole": "CLINICIAN_0"
+        },
+        "SectionDetails": {
+          "SectionName": "SMALL_TALK"
+        },
+        "SegmentId": "f23fd0b6-692d-421c-b841-ecbbf5718202"
+      },
+      {
+        "BeginAudioTime": 96.276,
+        "Content": "All participants can chat.",
+        "EndAudioTime": 98.436,
+        "ParticipantDetails": {
+          "ParticipantRole": "CLINICIAN_0"
+        },
+        "SectionDetails": {
+          "SectionName": "SMALL_TALK"
+        },
+        "SegmentId": "92515a9e-bfa8-4ae7-bde2-6928fb5a04a3"
+      },
+      {
+        "BeginAudioTime": 146.646,
+        "Content": "OK,",
+        "EndAudioTime": 146.966,
+        "ParticipantDetails": {
+          "ParticipantRole": "PATIENT_0"
+        },
+        "SectionDetails": {
+          "SectionName": "SMALL_TALK"
+        },
+        "SegmentId": "c0cf7f3b-a1bb-4247-8e27-e10d253693ca"
+      },
+      {
+        "BeginAudioTime": 147.046,
+        "Content": "and then call.",
+        "EndAudioTime": 147.956,
+        "ParticipantDetails": {
+          "ParticipantRole": "CLINICIAN_0"
+        },
+        "SectionDetails": {
+          "SectionName": "SMALL_TALK"
+        },
+        "SegmentId": "99282d5b-f80c-4138-a3fc-7459c324c2f7"
+      }
+    ],
+    "Participants": [
+      {
+        "Role": "CLINICIAN_0",
+        "SpeakingDuration": 10.530000000000015
+      },
+      {
+        "Role": "PATIENT_0",
+        "SpeakingDuration": 1.2100000000000222
+      }
+    ]
+  }
+}

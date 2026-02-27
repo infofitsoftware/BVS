@@ -1,0 +1,48 @@
+############################
+# Python / Backend
+############################
+
+# Virtual environments
+backend/venv/
+venv/
+.venv/
+
+# Python cache / artifacts
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment files (secrets, config)
+.env
+backend/.env
+audio_processor/.env
+
+############################
+# Node / Frontend
+############################
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+
+############################
+# Editor / OS
+############################
+
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+############################
+# Tooling / IDE
+############################
+
+.cursor/
+*.log
+

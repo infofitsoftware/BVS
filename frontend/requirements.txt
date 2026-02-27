@@ -1,0 +1,4 @@
+# Frontend runtime/build prerequisites (informational)
+nodejs>=18
+npm>=9
+vite>=5

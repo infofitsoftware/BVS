@@ -1,0 +1,26 @@
+Speaker1: Let’s begin the IDT discussion for today. The resident is Margaret Lewis, an 82-year-old female currently in assisted living. Over the past month, staff have observed increased forgetfulness and some confusion around time of day. There were also two recent incidents of wandering within the building.
+
+Speaker2: To add to that, her sleep pattern has become more fragmented. She is awake several times during the night and has been found in common areas early in the morning. Appetite has been variable, with some days of good intake and other days where meals are partially eaten.
+
+Speaker3: From my perspective, there have been changes in mobility. She continues to ambulate independently but appears less steady, particularly when transitioning from sitting to standing. There have been no reported falls, but staff have expressed concern about increased fall risk.
+
+Speaker4: Family has shared concerns about her cognitive changes. Her daughter reported noticing repeated questions during visits and difficulty following conversations. The family is also concerned about safety, especially related to wandering and nighttime activity.
+
+Speaker5: There have also been reports of increased anxiety. The resident has verbalized feeling “disoriented” at times and appears more distressed when routines change. These episodes seem more frequent in the late afternoon.
+
+Speaker1: Vital signs have been generally stable. Blood pressure has been within her usual range, though there were a few readings described as slightly lower than baseline. No acute medical events were reported.
+
+Speaker2: Regarding nutrition, weight has remained stable overall. However, hydration has been inconsistent, with staff noting she sometimes refuses fluids unless prompted.
+
+Speaker3: Environmental factors may be contributing. The unit has been busier recently, and room changes earlier this year may still be affecting her sense of orientation.
+
+Speaker4: The family asked whether additional supervision overnight might be helpful. They are open to discussing care adjustments but want to avoid unnecessary restrictions.
+
+Speaker1: Based on today’s discussion, the group agreed to continue close monitoring of cognition, sleep patterns, and mobility. We will also increase communication with family regarding observed changes and reassess safety strategies during the next IDT review.
+
+
+output: 
+{
+  "summary": "Margaret Lewis is an 82-year-old female residing in assisted living who has demonstrated recent changes in cognition, sleep, and behavior. Speaker1 noted increased forgetfulness and confusion regarding time of day over the past month, along with two incidents of wandering within the building. Speaker2 added that sleep has become fragmented, with multiple nighttime awakenings and early morning presence in common areas, and described variable appetite with inconsistent meal completion. Speaker3 stated that while she continues to ambulate independently, her steadiness has declined, particularly during sit-to-stand transitions, raising staff concern for fall risk despite no reported falls. Speaker4 relayed family observations of repeated questioning, difficulty following conversations, and concerns related to safety, particularly wandering and nighttime activity. Speaker5 shared that the resident has expressed feelings of disorientation and increased anxiety, with distress appearing more pronounced in the late afternoon. Speaker1 stated that vital signs have remained generally stable, with some readings slightly lower than her usual baseline and no acute medical events. Speaker2 noted stable weight overall but inconsistent hydration, with occasional refusal of fluids unless prompted. Speaker3 discussed recent environmental changes on the unit that may be affecting orientation. The group agreed to continue close monitoring of cognition, sleep, mobility, and safety, maintain communication with family regarding observed changes, and reassess current strategies at the next IDT review.",
+  "confidence": 85
+}

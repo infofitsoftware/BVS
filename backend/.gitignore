@@ -1,0 +1,14 @@
+# Virtual environment for backend
+venv/
+.venv/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Local environment / secrets
+.env
+
+# Misc
+*.log
+

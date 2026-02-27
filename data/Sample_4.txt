@@ -1,0 +1,24 @@
+Speaker1: We’ll move on to the IDG discussion for Robert Chen, a 76-year-old male on hospice services with end-stage COPD. Over the past two weeks, there has been increased shortness of breath with minimal exertion.
+
+Speaker2: His oxygen saturation has been described as in the low 90s at rest and dropping with activity. Respiratory rate has been elevated at times, particularly in the evenings. He reports increased fatigue and spends more time resting during the day.
+
+Speaker3: Medication adherence has been generally consistent, but there have been some challenges with inhaler technique, especially during episodes of dyspnea. No recent medication changes were made.
+
+Speaker4: Family reported that his appetite has declined. Meals are often partially eaten, and he has lost interest in foods he previously enjoyed. They also described increased withdrawal from social interactions.
+
+Speaker5: Emotionally, he has expressed frustration related to loss of independence. During recent conversations, he shared fears about worsening breathing and what that may mean for the future.
+
+Speaker1: There have been no recent hospitalizations. Vital signs have been relatively consistent with his baseline, though blood pressure has been described as a bit low on several visits.
+
+Speaker2: Sleep has been disrupted due to coughing and breathlessness at night. He naps intermittently during the day.
+
+Speaker3: The family also mentioned feeling overwhelmed with caregiving demands. They are trying to manage symptoms at home but report increased stress and uncertainty.
+
+Speaker1: During today’s discussion, the group reviewed current symptom patterns and family concerns. The team agreed to continue current hospice services and maintain close follow-up on respiratory symptoms, nutrition, sleep, and caregiver stress.
+
+
+Output:
+{
+  "summary": "Robert Chen is a 76-year-old male receiving hospice services for end-stage COPD with recent progression of respiratory symptoms. Speaker1 noted increased shortness of breath over the past two weeks with minimal exertion. Speaker2 added that oxygen saturation has been in the low 90s at rest with drops during activity, along with episodes of elevated respiratory rate, particularly in the evenings. Increased fatigue was also described, with more daytime rest. Speaker3 stated that medication adherence has been generally consistent, though challenges with inhaler technique occur during episodes of dyspnea, and no recent medication changes were reported. Speaker4 relayed family observations of decreased appetite, partial meal intake, and reduced interest in previously enjoyed foods, as well as increased social withdrawal. Speaker5 shared that the patient has expressed frustration related to loss of independence and fear regarding worsening breathing and future decline. Speaker1 stated there have been no recent hospitalizations and that vital signs have remained near baseline, with blood pressure described as a bit low on several visits. Speaker2 noted disrupted sleep due to coughing and breathlessness, with intermittent daytime napping. Speaker3 relayed family reports of increasing caregiver stress. The group agreed to continue current hospice services and maintain close follow-up on respiratory status, nutrition, sleep patterns, and caregiver well-being.",
+  "confidence": 87
+}

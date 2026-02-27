@@ -1,0 +1,14 @@
+{
+  "prompt_name": "summary_with_evidence",
+  "default_version": "v1",
+  "versions": {
+    "v1": {
+      "provider": "anthropic",
+      "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "max_tokens": 8000,
+      "system_prompt_file": "../prompt_registry/Summary_Patient_Plan_With_Evidence.txt"
+    }
+  }
+}
+
+

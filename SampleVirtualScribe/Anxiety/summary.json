@@ -1,0 +1,95 @@
+{
+  "ClinicalDocumentation": {
+    "Sections": [
+      {
+        "SectionName": "CHIEF_COMPLAINT",
+        "Summary": []
+      },
+      {
+        "SectionName": "HISTORY_OF_PRESENT_ILLNESS",
+        "Summary": []
+      },
+      {
+        "SectionName": "REVIEW_OF_SYSTEMS",
+        "Summary": []
+      },
+      {
+        "SectionName": "PAST_MEDICAL_HISTORY",
+        "Summary": []
+      },
+      {
+        "SectionName": "ASSESSMENT",
+        "Summary": [
+          {
+            "EvidenceLinks": [
+              {
+                "SegmentId": "dab99aea-192d-40f2-9790-eefcb2cf31dd"
+              },
+              {
+                "SegmentId": "24368102-f530-425c-9336-c3e125515960"
+              },
+              {
+                "SegmentId": "4c6951d8-7e92-47ef-81ba-6722e332084c"
+              },
+              {
+                "SegmentId": "f23fd0b6-692d-421c-b841-ecbbf5718202"
+              },
+              {
+                "SegmentId": "92515a9e-bfa8-4ae7-bde2-6928fb5a04a3"
+              }
+            ],
+            "SummarizedSegment": "- Checking audio setup"
+          }
+        ]
+      },
+      {
+        "SectionName": "PLAN",
+        "Summary": [
+          {
+            "EvidenceLinks": [
+              {
+                "SegmentId": "dab99aea-192d-40f2-9790-eefcb2cf31dd"
+              },
+              {
+                "SegmentId": "24368102-f530-425c-9336-c3e125515960"
+              },
+              {
+                "SegmentId": "4c6951d8-7e92-47ef-81ba-6722e332084c"
+              },
+              {
+                "SegmentId": "f23fd0b6-692d-421c-b841-ecbbf5718202"
+              },
+              {
+                "SegmentId": "92515a9e-bfa8-4ae7-bde2-6928fb5a04a3"
+              },
+              {
+                "SegmentId": "c0cf7f3b-a1bb-4247-8e27-e10d253693ca"
+              },
+              {
+                "SegmentId": "99282d5b-f80c-4138-a3fc-7459c324c2f7"
+              }
+            ],
+            "SummarizedSegment": "Checking audio setup\n- Unfortunately, there are no clues provided in the tags, and the conversation transcript does not seem to contain any information about a detailed plan for the patient. The transcript appears to just be testing out the recording or chat functionality, without any substantive medical discussion or plan being mentioned.\n"
+          }
+        ]
+      },
+      {
+        "SectionName": "PHYSICAL_EXAMINATION",
+        "Summary": []
+      },
+      {
+        "SectionName": "PAST_FAMILY_HISTORY",
+        "Summary": []
+      },
+      {
+        "SectionName": "PAST_SOCIAL_HISTORY",
+        "Summary": []
+      },
+      {
+        "SectionName": "DIAGNOSTIC_TESTING",
+        "Summary": []
+      }
+    ],
+    "SessionId": "22e5f329-8fef-43b7-995b-87346a44c580"
+  }
+}
